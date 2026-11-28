@@ -1,0 +1,810 @@
+district,year,crop,area_acres,rainfall_mm,fertilize
+r_kg,temperature_c,production_tons,yield_per_acre,y
+ield_z,yield_vs_avg_pct,flags,status,advice
+Multan,2016,Wheat,5540,357.3,85.6,24.8,6358.4,1.148
+,-0.8621294689497129,-12.816472218794194,None,Norma
+l,No action needed
+Sahiwal,2017,Wheat,28063,402.4,101.6,32.2,39036.5,1
+.391,0.3792450126725694,5.637880787157901,None,Norm
+al,No action needed
+Okara,2015,Cotton,29585,423.9,84.3,27.1,20799.5,0.7
+03,0.10173713640655134,1.4594721365301044,None,Norm
+al,No action needed
+Faisalabad,2023,Rice,14773,437.7,97.7,22.9,20143.1,
+1.364,0.8981755009467399,11.598605017437302,None,No
+rmal,No action needed
+Rahim Yar 
+Khan,2016,Rice,17818,424.7,27.0,25.9,15683.7,0.88,
+2.1683402733816015,-28.000899988750128,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Rahim Yar 
+Khan,2024,Cotton,26184,306.5,117.9,35.3,21029.9,0.8
+03,1.1077904012426627,15.891829481697982,None,Norma
+l,No action needed
+Okara,2019,Rice,8199,355.2,73.6,29.8,8827.8,1.077,
+0.9201923239132481,-11.882919645322609,None,Normal,
+No action needed
+Lahore,2019,Rice,19742,561.7,63.1,31.7,24046.3,1.21
+8,-0.02684785246635541,-0.34670021170188914,None,No
+rmal,No action needed
+Sahiwal,2018,Wheat,21745,459.7,71.4,31.2,28187.8,1.
+296,-0.10606599866124432,-1.5767839682554574,None,N
+ormal,No action needed
+Sargodha,2022,Rice,18613,391.2,68.7,25.7,21273.8,1.
+143,-0.5020310819593832,-6.482987144478869,None,Nor
+mal,No action needed
+Sargodha,2021,Rice,16009,495.0,123.3,31.0,24479.9,1
+.529,1.9435786058314004,25.098436269546642,None,Nor
+mal,No action needed
+Sargodha,2015,Rice,25980,422.1,15.0,21.4,22981.3,0.
+885,-2.1366613914153993,-27.591814193231667,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Sargodha,2023,Rice,16544,396.5,101.5,30.6,22160.8,1
+.34,0.7461168675089708,9.63499319894867,None,Normal
+,No action needed
+Rahim Yar 
+Khan,2022,Rice,12928,468.6,90.3,31.0,16410.6,1.269,
+0.2962767435889032,3.8259749025864487,None,Normal,N
+o action needed
+Faisalabad,2017,Wheat,20104,339.1,40.8,31.6,18556.2
+,0.923,-2.0115502852666394,-29.90383611319428,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Sargodha,2018,Rice,27312,326.9,114.4,37.4,36625.4,1
+.341,0.7524526439022104,9.716810358052342,None,Norm
+al,No action needed
+Sargodha,2017,Rice,21455,394.4,120.9,27.9,27938.8,1
+.302,0.5053573645658365,6.52594115300833,None,Norma
+l,No action needed
+Sahiwal,2020,Wheat,5770,494.4,84.6,23.6,7715.0,1.33
+7,0.10338401675650653,1.5369134525018868,None,Norma
+l,No action needed
+Okara,2015,Rice,21435,344.6,72.4,31.6,23371.0,1.09,-0.8378272308011225,-10.81929657697459,None,Normal,
+No action needed
+Sahiwal,2023,Wheat,25216,492.4,41.6,32.2,29905.7,1.
+186,-0.6680050644161871,-9.930606316628843,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Bahawalpur,2015,Wheat,26014,80.0,68.0,21.6,24764.7,
+0.952,-1.8634027133857916,-27.70146476680494,"Droug
+ht risk, Low yield",Critical,"arrange 
+canal/tubewell irrigation; inspect soil, seed 
+quality and water management"
+Sahiwal,2021,Cotton,23058,348.4,90.3,32.4,16991.9,0
+.737,0.4437952464508292,6.366473633887182,None,Norm
+al,No action needed
+Lahore,2022,Cotton,17543,360.9,47.9,18.0,12270.9,0.
+699,0.06149500581310689,0.8821778427233751,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Faisalabad,2017,Cotton,10814,475.0,80.8,29.7,7384.9
+,0.683,-0.09947351656066979,-1.4269993325034647,Non
+e,Normal,No action needed
+Sargodha,2018,Cotton,12241,421.2,107.7,23.0,9411.5,
+0.769,0.7657322911983848,10.984827984340907,None,No
+rmal,No action needed
+Rahim Yar 
+Khan,2017,Wheat,11596,80.0,63.0,25.4,11693.8,1.008,-1.5773246435469117,-23.44860975308758,"Drought 
+risk, Low yield",Critical,"arrange canal/tubewell 
+irrigation; inspect soil, seed quality and water 
+management"
+Okara,2021,Cotton,7424,308.4,74.4,28.0,4908.3,0.661
+,-0.32080523482461426,-4.602117948440398,None,Norma
+l,No action needed
+Sahiwal,2018,Cotton,25818,424.1,114.4,31.1,20700.6,
+0.802,1.0977298685943015,15.747505908246296,None,No
+rmal,No action needed
+Multan,2015,Wheat,11896,228.3,98.8,34.2,16667.6,1.4
+01,0.4303303822866551,6.397319182464578,None,Normal
+,No action needed
+Lahore,2017,Wheat,14278,425.6,38.7,34.6,14915.8,1.0
+45,-1.388308775974795,-20.638687690452905,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Sargodha,2016,Wheat,8821,252.1,70.1,36.9,8981.4,1.0
+18,-1.5262392739328259,-22.689171357780914,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Lahore,2024,Wheat,8539,391.3,130.7,30.7,13994.3,1.6
+39,1.6461621791018939,24.471952990763345,None,Norma
+l,No action needed
+Sahiwal,2023,Cotton,19480,240.9,92.0,27.4,13694.3,0
+.703,0.10173713640655134,1.4594721365301044,None,No
+rmal,No action needed
+Lahore,2021,Cotton,17353,513.2,120.4,31.8,15003.7,0
+.865,1.7315434254410504,24.839891035702056,None,Nor
+mal,No action needed
+Sahiwal,2021,Wheat,24288,327.2,79.8,28.1,31574.4,1.
+3,-0.08563185081561003,-1.2730086101327864,None,Nor
+mal,No action needed
+Bahawalpur,2019,Wheat,29258,165.5,97.0,39.1,29734.5
+,1.016,-1.536456347855643,-22.84105903684225,"Droug
+ht risk, Heat stress, Low yield",Critical,"arrange 
+canal/tubewell irrigation; shift sowing date or use
+heat-tolerant variety; inspect soil, seed quality 
+and water management"
+Okara,2021,Wheat,15629,431.8,124.9,27.8,23026.1,1.4
+73,0.7981450435080721,11.865275628672611,None,Norma
+l,No action needed
+Multan,2023,Cotton,23650,659.6,57.2,28.2,18568.0,0.
+785,0.9267008135721626,13.294005159567757,None,Norm
+al,No action needed
+Multan,2020,Wheat,10741,410.8,32.6,29.8,10957.3,1.0
+2,-1.5160222000100088,-22.53728367871958,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Sargodha,2016,Rice,10298,269.7,86.9,29.8,10520.3,1.
+022,-1.2686600255414682,-16.382863396025716,None,No
+rmal,No action needed
+Faisalabad,2015,Wheat,10701,300.6,98.9,29.5,14669.4
+,1.371,0.27707427344439794,4.119003996544568,None,N
+ormal,No action needed
+Okara,2016,Wheat,14875,430.1,58.1,27.6,18801.9,1.26
+4,-0.2695391814263186,-4.0069868332368035,None,Norm
+al,No action needed
+Sahiwal,2020,Cotton,15857,298.9,103.9,30.7,11362.3,
+0.717,0.24258459348360692,3.4800021648536017,None,N
+ormal,No action needed
+Lahore,2024,Rice,27677,267.8,107.8,27.3,37843.8,1.3
+67,0.9171828301264604,11.84405649474838,None,Normal
+,No action needed
+Faisalabad,2017,Rice,26354,343.2,126.4,32.9,37646.2
+,1.428,1.3036651901141227,16.834903200073636,None,N
+ormal,No action needed
+Rahim Yar 
+Khan,2021,Rice,20892,368.7,125.0,33.2,30410.8,1.456
+,1.4810669291248533,19.125783654977056,None,Normal,
+No action needed
+Multan,2017,Rice,29234,389.1,77.3,23.9,34067.4,1.16
+5,-0.36264400130809477,-4.683009644197611,None,Norm
+al,No action needed
+Rahim Yar 
+Khan,2016,Cotton,24488,484.8,77.2,27.9,17093.9,0.69
+8,0.05143447316474578,0.7378542692717094,None,Norma
+l,No action needed
+Sargodha,2023,Cotton,23624,394.4,158.5,23.1,23526.8
+,0.996,3.049473202376355,43.746279157871946,Unusual
+ly high yield,Normal,verify data entry; study what 
+worked here
+Lahore,2024,Cotton,11102,612.1,79.9,25.3,9320.8,0.8
+4,1.4800301092320227,21.23180169941008,None,Normal,
+No action needed
+Okara,2020,Wheat,6129,479.7,87.0,20.5,8022.9,1.309,
+-0.03965501816293346,-0.5895140543567989,None,Norma
+l,No action needed
+Sargodha,2024,Rice,25979,358.3,58.8,28.9,26826.8,1.
+033,-1.1989664852158248,-15.482874645885103,None,No
+rmal,No action needed
+Faisalabad,2021,Cotton,13340,405.8,97.6,25.7,10144.
+5,0.76,0.6751874973631348,9.685915823275781,None,No
+rmal,No action needed
+Bahawalpur,2024,Wheat,10049,204.4,95.0,36.1,12721.7
+,1.266,-0.25932210750350143,-3.8550991541754787,Non
+e,Normal,No action needed
+Rahim Yar 
+Khan,2020,Wheat,5231,408.8,44.6,18.8,6283.0,1.201,
+0.591377009995058,-8.791448723668827,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Lahore,2017,Cotton,7293,322.3,71.7,32.1,4546.9,0.62
+3,-0.7031054754623365,-10.086413739604193,None,Norm
+al,No action needed
+Rahim Yar 
+Khan,2016,Wheat,16906,262.7,87.0,27.6,20183.7,1.194
+,-0.6271367687249185,-9.323055600383512,None,Normal
+,No action needed
+Faisalabad,2020,Wheat,7376,507.1,107.0,18.5,11484.0
+,1.557,1.227262148266391,18.244558149248636,None,No
+rmal,No action needed
+Faisalabad,2022,Cotton,5122,472.9,90.3,36.6,4056.2,
+0.792,0.9971245421106903,14.304270173729506,None,No
+rmal,No action needed
+Lahore,2018,Rice,7980,457.6,87.0,25.8,11508.1,1.442
+,1.392366059619488,17.980343427525348,None,Normal,N
+o action needed
+Okara,2020,Rice,26917,504.2,58.9,24.1,30150.3,1.12,-0.6477539390039111,-8.364781803863796,None,Normal,
+No action needed
+Bahawalpur,2017,Wheat,11479,215.8,115.2,33.7,14589.
+2,1.271,-0.23377942269645915,-3.475379956522151,Non
+e,Normal,No action needed
+Faisalabad,2018,Wheat,17022,407.35,138.8,32.2,28406
+.5,1.669,1.799418287944151,26.750268176683356,None,
+Normal,No action needed
+Okara,2021,Rice,18100,365.7,119.4,26.6,25649.0,1.41
+7,1.2339716497884794,15.934914449933025,None,Normal
+,No action needed
+Bahawalpur,2017,Cotton,5620,360.3,95.3,22.8,3988.5,
+0.71,0.17216086494507912,2.469737150691853,None,Nor
+mal,No action needed
+Lahore,2023,Wheat,21874,407.3,92.8,29.6,31642.4,1.4
+47,0.6653230825114493,9.890735800875273,None,Normal
+,No action needed
+Okara,2019,Cotton,7473,409.2,70.6,34.2,4712.0,0.631
+,-0.6226212142754476,-8.931825151990758,None,Normal
+,No action needed
+Lahore,2021,Wheat,14598,354.3,102.0,25.7,21091.0,1.
+445,0.6551060085886322,9.738848121813938,None,Norma
+l,No action needed
+Lahore,2022,Rice,28960,487.8,74.3,32.3,34125.9,1.17
+8,-0.28027890819597057,-3.6193865758496147,None,Nor
+mal,No action needed
+Faisalabad,2019,Cotton,8435,323.0,132.3,33.2,6660.9
+,0.79,0.9770034768139682,14.015623026826152,None,No
+rmal,No action needed
+Bahawalpur,2021,Cotton,10863,251.5,90.9,31.3,7174.7
+,0.66,-0.33086576747297536,-4.746441521892075,None,
+Normal,No action needed
+Sahiwal,2024,Rice,28128,248.6,107.8,28.9,33643.4,1.
+196,-0.16623493311764376,-2.146677711983136,None,No
+rmal,No action needed
+Bahawalpur,2016,Cotton,19572,217.1,61.1,23.8,10398.
+1,0.531,-1.6286744791115577,-23.364182497158627,Low
+yield,Warning,"inspect soil, seed quality and water
+management"
+Lahore,2023,Cotton,10226,513.5,70.7,34.5,8249.5,0.8
+07,1.148032531836107,16.46912377550469,None,Normal,
+No action needed
+Faisalabad,2023,Wheat,7391,556.5,77.2,30.5,10016.7,
+1.355,0.1953376820618608,2.903902564053884,None,Nor
+mal,No action needed
+Sahiwal,2016,Rice,13863,383.0,78.0,28.2,16277.0,1.1
+74,-0.3056220137689321,-3.9466552122643828,None,Nor
+mal,No action needed
+Multan,2023,Rice,27881,530.2,62.4,28.8,35775.9,1.28
+3,0.38497761309426853,4.971415130038159,None,Normal
+,No action needed
+Bahawalpur,2022,Rice,27163,363.8,104.7,22.5,37222.7
+,1.37,0.9361901593061822,12.089507972059454,None,No
+rmal,No action needed
+Sargodha,2020,Wheat,7293,338.8,111.2,31.9,9824.3,1.
+347,0.15446938637059224,2.2963518478085643,None,Nor
+mal,No action needed
+Rahim Yar 
+Khan,2015,Rice,26524,362.6,85.3,34.1,32512.4,1.226,
+0.02383835867956762,0.3078370611276471,None,Normal,
+No action needed
+Faisalabad,2016,Rice,17855,407.35,83.4,30.9,17502.3
+,0.98,-1.5347626340575642,-19.819184078380836,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Okara,2024,Cotton,25857,423.9,102.6,35.8,20925.1,0.
+809,1.1681535971328292,16.757770922408042,None,Norm
+al,No action needed
+Bahawalpur,2020,Cotton,28828,383.9,102.5,21.6,20963
+.1,0.727,0.34318991996721804,4.923237899370392,None
+,Normal,No action needed
+Okara,2024,Rice,28830,464.9,57.8,29.6,36223.0,1.256
+,0.213911650476779,2.7623518342384523,None,Normal,N
+o action needed
+Bahawalpur,2023,Rice,13771,215.8,136.7,24.5,20016.6
+,1.454,1.4683953763383726,18.962149336769674,None,N
+ormal,No action needed
+Multan,2015,Cotton,17166,385.6,62.3,19.3,10741.4,0.
+626,-0.6729238775172532,-9.653443019249153,None,Nor
+mal,No action needed
+Sahiwal,2019,Wheat,11137,348.3,72.1,28.6,12945.0,1.
+162,-0.7906099514899928,-11.753258465364858,None,No
+rmal,No action needed
+Multan,2016,Rice,24216,361.20000000000005,56.8,25.2
+,22435.8,0.926,-1.876894559292544,-24.2373106699802
+5,Low yield,Warning,"inspect soil, seed quality and
+water management"
+Sahiwal,2024,Cotton,12499,561.0,56.7,26.8,9046.3,0.
+724,0.3130083220221347,4.49026717901535,None,Normal
+,No action needed
+Multan,2019,Wheat,23668,521.6,138.3,29.1,42432.2,1.
+793,2.4328768711588125,36.16730427848607,Unusually 
+high yield,Normal,verify data entry; study what 
+worked here
+Rahim Yar 
+Khan,2020,Rice,5118,517.7,104.5,28.1,6963.4,1.361,0
+.8791681717670181,11.353153540126204,None,Normal,No
+action needed
+Sahiwal,2022,Cotton,11588,300.4,79.4,36.5,7989.2,0.
+689,-0.03911032067050423,-0.5610578917934039,None,N
+ormal,No action needed
+Lahore,2016,Wheat,25949,588.9,92.6,25.8,37239.8,1.4
+35,0.6040206389745465,8.97940972650726,None,Normal,
+No action needed
+Okara,2019,Wheat,9954,186.9,108.7,25.1,12731.8,1.27
+9,-0.19291112700519059,-2.867829240276809,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Sargodha,2021,Cotton,18551,339.9,29.0,30.2,10122.8,
+0.546,-1.477766489386141,-21.19932889538344,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Multan,2022,Wheat,28325,179.0,73.5,31.6,34301.9,1.2
+11,-0.5402916403809723,-8.03201032836216,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Lahore,2016,Rice,22747,288.0,101.0,24.8,27583.2,1.2
+13,-0.058526734432556606,-0.7557860072203493,None,N
+ormal,No action needed
+Bahawalpur,2022,Wheat,21790,80.0,135.1,42.7,21763.5
+,0.999,-1.6233014761995888,-24.13210430886359,"Drou
+ght risk, Heat stress, Low yield",Critical,"arrange
+canal/tubewell irrigation; shift sowing date or use
+heat-tolerant variety; inspect soil, seed quality 
+and water management"
+Okara,2020,Cotton,12540,398.6,83.8,29.5,9091.5,0.72
+5,0.32306885467049584,4.634590752467038,None,Normal
+,No action needed
+Faisalabad,2020,Cotton,10892,387.9,101.6,38.1,7443.
+8,0.683,-0.09947351656066979,-1.4269993325034647,He
+at stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Multan,2018,Rice,14341,508.9,87.0,23.9,18026.2,1.25
+7,0.22024742687001866,2.844168993342122,None,Normal
+,No action needed
+Lahore,2022,Wheat,23567,221.0,48.1,36.8,24728.6,1.0
+49,-1.3678746281291607,-20.334912332330234,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Rahim Yar 
+Khan,2015,Wheat,5625,80.0,112.0,31.4,6069.8,1.079,
+1.2146185192869037,-18.056597146410226,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Faisalabad,2021,Wheat,23263,473.1,74.0,34.1,31801.6
+,1.367,0.25664012559876365,3.815228638421897,None,N
+ormal,No action needed
+Rahim Yar 
+Khan,2019,Rice,7245,380.4,84.7,31.4,9094.7,1.255,0.
+20757587408353792,2.680534675134738,None,Normal,No 
+action needed
+Sahiwal,2023,Rice,20718,402.4,87.0,28.8,31569.4,1.5
+24,1.9118997238651991,24.68935047402818,None,Normal
+,No action needed
+Sargodha,2024,Wheat,19649,539.9,77.2,35.7,27858.6,1
+.418,0.5171755106306002,7.6883644544859076,None,Nor
+mal,No action needed
+Rahim Yar 
+Khan,2019,Wheat,23598,155.4,64.2,37.3,23805.3,1.009
+,-1.5722161065855036,-23.372665913556922,"Drought 
+risk, Low yield",Critical,"arrange canal/tubewell 
+irrigation; inspect soil, seed quality and water 
+management"
+Okara,2016,Rice,26959,387.1,124.0,18.0,37463.0,1.39
+,1.0629056871709883,13.725851154133295,None,Normal,
+No action needed
+Bahawalpur,2021,Rice,20265,351.8,75.1,27.9,22356.0,
+1.103,-0.7554621376889983,-9.755673508626582,None,N
+ormal,No action needed
+Sahiwal,2015,Wheat,7148,433.5,60.9,33.8,7490.4,1.04
+8,-1.3729831650905688,-20.410856171860893,None,Norm
+al,No action needed
+Sahiwal,2015,Rice,24539,306.2,114.6,33.9,32348.9,1.
+318,0.6067297868576825,7.835015698667425,None,Norma
+l,No action needed
+Faisalabad,2020,Rice,19989,445.0,45.7,37.4,20702.7,
+1.036,-1.179959156036103,-15.237423168574015,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Multan,2020,Cotton,5627,205.9,65.4,28.3,3028.6,0.53
+8,-1.55825075057303,-22.353917482996877,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Lahore,2018,Cotton,8233,425.6,99.8,39.8,5403.9,0.65
+6,-0.3711078980664198,-5.323735815698793,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Bahawalpur,2016,Rice,17470,202.2,88.0,31.7,18573.7,
+1.063,-1.0088931934186134,-13.02835987277431,None,N
+ormal,No action needed
+Bahawalpur,2024,Cotton,29512,113.9,89.5,25.5,18846.
+3,0.639,-0.5421369530885587,-7.777236564377333,Drou
+ght risk,Warning,arrange canal/tubewell irrigation
+Rahim Yar 
+Khan,2023,Rice,9558,324.9,84.3,24.6,11181.6,1.17,-0
+.3309651193418936,-4.273923848679162,None,Normal,No
+action needed
+Lahore,2015,Wheat,25499,410.8,86.7,34.1,30777.5,1.2
+07,-0.5607257882266066,-8.335785686484831,None,Norm
+al,No action needed
+Faisalabad,2023,Cotton,16357,242.3,45.2,26.0,9480.9
+,0.58,-1.1357083793418643,-16.292327398026384,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Rahim Yar 
+Khan,2022,Cotton,25648,179.2,137.1,38.6,18543.5,0.7
+23,0.3029477893737736,4.345943605563662,"Drought 
+risk, Heat stress",Critical,arrange canal/tubewell 
+irrigation; shift sowing date or use heat-tolerant 
+variety
+Rahim Yar 
+Khan,2024,Wheat,11829,182.5,104.3,32.0,14261.3,1.20
+6,-0.5658343251880157,-8.411729526015499,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Lahore,2017,Rice,18531,418.20000000000005,100.1,36.
+6,22420.7,1.21,-0.07753406361227844,-1.001237484531
+4365,None,Normal,No action needed
+Multan,2017,Wheat,29080,574.1,67.0,34.2,40792.9,1.4
+03,0.4405474562094722,6.549206861525914,None,Normal
+,No action needed
+Bahawalpur,2023,Wheat,18354,525.8,94.8,28.3,28763.5
+,1.567,1.2783475178804766,19.003996544555314,None,N
+ormal,No action needed
+Faisalabad,2015,Cotton,11234,422.4,68.6,24.4,7766.0
+,0.691,-0.018989255373782005,-0.27241074489005035,N
+one,Normal,No action needed
+Rahim Yar 
+Khan,2018,Wheat,14853,318.5,109.6,24.8,20449.7,1.37
+7,0.30772549521284936,4.574667033728574,None,Normal
+,No action needed
+Bahawalpur,2020,Rice,6217,325.9,50.1,32.2,6011.1,0.
+967,-1.617127727169689,-20.882807146728844,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Sahiwal,2018,Rice,9997,431.8,107.7,22.7,13241.7,1.3
+25,0.6510802216103644,8.40773581239327,None,Normal,
+No action needed
+Sahiwal,2024,Wheat,7111,424.2,128.1,34.2,11782.7,1.
+657,1.7381158444072482,25.838942102315364,None,Norm
+al,No action needed
+Sargodha,2020,Rice,11167,385.7,82.3,28.3,13960.0,1.
+25,0.17589699211733673,2.271448879616278,None,Norma
+l,No action needed
+Sahiwal,2016,Cotton,22513,496.6,88.6,29.1,17705.6,0
+.786,0.9367613462205236,13.438328733019445,None,Nor
+mal,No action needed
+Bahawalpur,2015,Rice,28284,189.1,109.8,33.3,33276.6
+,1.177,-0.28661468458921024,-3.7012037349532956,Dro
+ught risk,Warning,arrange canal/tubewell irrigation
+Multan,2015,Rice,12113,250.6,78.4,26.9,13331.0,1.10
+1,-0.7681336904754791,-9.919307826833979,None,Norma
+l,No action needed
+Bahawalpur,2022,Cotton,18741,86.9,81.3,28.6,10386.4
+,0.554,-1.397282228199252,-20.044740307770013,Droug
+ht risk,Warning,arrange canal/tubewell irrigation
+Rahim Yar 
+Khan,2023,Cotton,5100,517.7,115.0,30.1,4509.7,0.884
+,1.9226935457599117,27.582038931283947,None,Normal,
+No action needed
+Bahawalpur,2021,Wheat,27695,158.9,110.0,31.2,38446.
+4,1.388,0.3639194017883431,5.410049268565897,Drough
+t risk,Warning,arrange canal/tubewell irrigation
+Faisalabad,2015,Rice,25928,408.9,103.4,21.3,33659.9
+,1.298,0.4800142589928749,6.198672516593562,None,No
+rmal,No action needed
+Bahawalpur,2020,Wheat,15289,440.2,87.0,26.8,20489.5
+,1.34,0.11870962764073281,1.76474497109389,None,Nor
+mal,No action needed
+Bahawalpur,2017,Rice,22837,328.8,64.8,30.9,25851.6,
+1.132,-0.571724622285028,-7.382975894619492,None,No
+rmal,No action needed
+Sargodha,2019,Wheat,8737,394.4,86.9,31.8,12591.0,1.
+441,0.6346718607429979,9.435072763691267,None,Norma
+l,No action needed
+Okara,2017,Wheat,22487,571.8,58.4,28.1,27830.7,1.23
+8,-0.4023611424229414,-5.981526661034153,None,Norma
+l,No action needed
+Faisalabad,2018,Cotton,9417,347.4,91.9,26.5,6242.3,
+0.663,-0.30068416952789206,-4.313470801537045,None,
+Normal,No action needed
+Sargodha,2022,Cotton,26415,468.6,109.0,25.2,22594.9
+,0.855,1.6309380989574394,23.396655301185266,None,N
+ormal,No action needed
+Faisalabad,2016,Cotton,13077,347.9,87.1,28.7,9526.5
+,0.728,0.35325045261557914,5.0675614728220575,None,
+Normal,No action needed
+Multan,2019,Rice,9356,361.20000000000005,85.4,31.7,
+11113.6,1.188,-0.2169211442635668,-2.80121498481268
+33,None,Normal,No action needed
+Rahim Yar 
+Khan,2017,Rice,17262,212.6,64.5,32.8,17358.2,1.006,-1.3700324478333143,-17.69193794168481,None,Normal,
+No action needed
+Multan,2018,Cotton,15255,483.7,96.1,27.9,12026.2,0.
+788,0.956882411517246,13.726975879922797,None,Norma
+l,No action needed
+Bahawalpur,2016,Wheat,26111,332.6,147.0,29.6,40126.
+8,1.537,1.1250914090382196,16.725681358635303,None,
+Normal,No action needed
+Sahiwal,2022,Rice,24468,297.3,84.2,25.2,28434.4,1.1
+62,-0.38165133048781663,-4.928461121508709,None,Nor
+mal,No action needed
+Okara,2016,Cotton,21110,272.2,30.7,20.7,10311.1,0.4
+88,-2.0612773829910855,-29.570096155580817,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Okara,2015,Wheat,22940,541.6,120.8,29.3,35554.0,1.5
+5,1.1915023895365315,17.712951272533985,None,Normal
+,No action needed
+Faisalabad,2022,Wheat,15947,543.0,69.2,25.9,22443.7
+,1.407,0.4609816040551065,6.852982219648585,None,No
+rmal,No action needed
+Multan,2018,Wheat,29809,513.7,94.5,29.4,43806.1,1.4
+7,0.7828194326238459,11.637444110080608,None,Normal
+,No action needed
+Okara,2023,Rice,13210,304.6,93.3,27.1,17916.6,1.356
+,0.8474892898008168,10.944067744607766,None,Normal,
+No action needed
+Multan,2020,Rice,22885,343.4,76.4,28.4,27789.7,1.21
+4,-0.05219095803931693,-0.6739688481166684,None,Nor
+mal,No action needed
+Lahore,2016,Cotton,7499,418.20000000000005,65.1,28.
+2,4844.3,0.646,-0.47171322455003095,-6.766971550215
+583,None,Normal,No action needed
+Okara,2024,Wheat,17941,381.3,101.6,28.8,26330.3,1.4
+68,0.7726023587010288,11.485556431019273,None,Norma
+l,No action needed
+Rahim Yar 
+Khan,2018,Rice,15783,207.5,87.3,35.6,14957.0,0.948,
+-1.7375074786412563,-22.437333169699013,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Multan,2019,Cotton,9481,218.2,64.9,33.2,5382.3,0.56
+8,-1.2564347711221977,-18.024210279446528,None,Norm
+al,No action needed
+Bahawalpur,2023,Cotton,8420,109.6,94.6,28.0,5991.7,
+0.712,0.19228193024180135,2.7583842975952066,Drough
+t risk,Warning,arrange canal/tubewell irrigation
+Rahim Yar 
+Khan,2021,Wheat,29206,321.3,81.6,24.9,40568.5,1.389
+,0.3690279387497522,5.485993108096587,None,Normal,N
+o action needed
+Sahiwal,2016,Wheat,21096,451.4,65.9,31.8,24591.0,1.
+166,-0.7701758036443586,-11.449483107242187,None,No
+rmal,No action needed
+Lahore,2020,Wheat,22550,460.4,87.0,28.3,35435.1,1.5
+71,1.298781665726111,19.307771902677985,None,Normal
+,No action needed
+Multan,2022,Rice,18269,281.8,65.4,29.5,17822.4,0.97
+6,-1.5601057396305258,-20.146452714795604,Low 
+yield,Warning,"inspect soil, seed quality and water
+management"
+Bahawalpur,2019,Cotton,23749,118.3,54.1,27.9,11661.
+5,0.491,-2.031095785046002,-29.137125435225776,"Dro
+ught risk, Low yield",Critical,"arrange 
+canal/tubewell irrigation; inspect soil, seed 
+quality and water management"
+Sargodha,2019,Cotton,22994,394.4,113.1,29.7,17583.5
+,0.765,0.7254901606049403,10.407533690534176,None,N
+ormal,No action needed
+Okara,2018,Cotton,6692,506.6,79.9,27.6,4942.0,0.738
+,0.4538557790991903,6.510797207338848,None,Normal,N
+o action needed
+Sargodha,2021,Wheat,29014,417.4,98.8,32.0,37734.5,1
+.301,-0.08052331385420203,-1.1970647706021298,None,
+Normal,No action needed
+Multan,2021,Cotton,28120,366.7,94.9,24.6,20949.8,0.
+745,0.524279507637718,7.521062221500596,None,Normal
+,No action needed
+Rahim Yar 
+Khan,2019,Cotton,13268,194.6,58.7,32.2,7376.9,0.556
+,-1.37716116290253,-19.75609316086665,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Faisalabad,2021,Rice,18875,363.2,100.7,35.0,24340.2
+,1.29,0.4293280478469519,5.5441352437640035,None,No
+rmal,No action needed
+Multan,2016,Cotton,28469,286.5,88.5,38.8,17366.1,0.
+61,-0.833892399891031,-11.962620194476015,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Sargodha,2023,Wheat,5522,439.7,63.2,32.2,7082.2,1.2
+83,-0.17247697915955632,-2.564053882154138,None,Nor
+mal,No action needed
+Sahiwal,2017,Cotton,23619,343.7,67.2,33.1,15731.4,0
+.666,-0.2705025715828087,-3.8805000811820034,None,N
+ormal,No action needed
+Rahim Yar 
+Khan,2022,Wheat,12940,357.5,40.1,30.4,13742.2,1.062
+,-1.3014636476308488,-19.347642418431555,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Lahore,2021,Rice,6663,489.9,81.4,34.7,8496.2,1.275,
+0.3342914019483455,4.316877857208601,None,Normal,No
+action needed
+Lahore,2015,Cotton,20148,277.0,24.7,26.6,9904.7,0.4
+92,-2.0210352523976414,-28.992801861774097,"Low 
+fertilizer, Low yield",Critical,"increase 
+fertilizer to recommended dose; inspect soil, seed 
+quality and water management"
+Faisalabad,2022,Rice,22944,441.0,155.2,29.0,34556.2
+,1.506,1.7978557487868723,23.2166416101617,None,Nor
+mal,No action needed
+Sargodha,2018,Wheat,19992,431.0,47.1,31.1,23752.5,1
+.188,-0.65778799049337,-9.778718637567508,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Sargodha,2019,Rice,25680,334.4,107.7,30.0,34056.2,1
+.326,0.6574159980036055,8.48955297149696,None,Norma
+l,No action needed
+Faisalabad,2024,Rice,11020,401.6,113.0,28.0,15987.1
+,1.451,1.4493880471586522,18.7166978594586,None,Nor
+mal,No action needed
+Sahiwal,2017,Rice,19112,387.5,66.5,25.9,21914.8,1.1
+47,-0.47668797638642163,-6.15571850806409,None,Norm
+al,No action needed
+Sahiwal,2019,Cotton,7863,506.5,42.9,28.3,5083.4,0.6
+46,-0.47171322455003095,-6.766971550215583,Low 
+fertilizer,Warning,increase fertilizer to 
+recommended dose
+Multan,2024,Rice,19778,357.1,99.8,30.3,26193.8,1.32
+4,0.6447444452171247,8.325918653289577,None,Normal,
+No action needed
+Sargodha,2015,Cotton,20203,411.8,80.0,31.7,11606.8,
+0.575,-1.1860110425836699,-17.013945265284768,None,
+Normal,No action needed
+Bahawalpur,2018,Rice,7852,170.6,66.6,31.2,8283.3,1.
+055,-1.0595794045645366,-13.682897145603857,Drought
+risk,Warning,arrange canal/tubewell irrigation
+Sahiwal,2020,Rice,21547,417.4,107.5,28.5,29822.0,1.
+384,1.024891028811546,13.234948199511143,None,Norma
+l,No action needed
+Rahim Yar 
+Khan,2020,Cotton,17349,450.6,87.0,20.7,12297.6,0.70
+9,0.16210033229671802,2.325413577240165,None,Normal
+,No action needed
+Faisalabad,2019,Wheat,23085,580.3,110.5,22.1,35154.
+6,1.523,1.0535718915784995,15.662467605205954,None,
+Normal,No action needed
+Sargodha,2017,Wheat,24946,351.9,69.2,34.6,28987.4,1
+.162,-0.7906099514899928,-11.753258465364858,None,N
+ormal,No action needed
+Bahawalpur,2019,Rice,11047,389.4,96.8,21.1,13678.2,
+1.238,0.09986767539845216,1.2896429703719736,None,N
+ormal,No action needed
+Okara,2022,Wheat,23378,231.1,100.9,30.5,30541.0,1.3
+06,-0.054980629047158606,-0.8173455729487911,None,N
+ormal,No action needed
+Sargodha,2020,Cotton,23781,538.7,76.0,21.7,17080.5,
+0.718,0.25264512613196805,3.6243257383052674,None,N
+ormal,No action needed
+Faisalabad,2016,Wheat,26089,257.9,76.8,31.3,29660.1
+,1.137,-0.9183233755252065,-13.651854453631529,None
+,Normal,No action needed
+Multan,2023,Wheat,29864,178.6,149.6,23.6,49596.5,1.
+661,1.7585499922528824,26.142717460438014,Drought 
+risk,Warning,arrange canal/tubewell irrigation
+Lahore,2020,Rice,17818,450.1,106.3,29.7,24301.6,1.3
+64,0.8981755009467399,11.598605017437302,None,Norma
+l,No action needed
+Multan,2021,Rice,9536,365.1,160.5,39.4,13403.2,1.40
+6,1.1642781094628345,15.034925699792389,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Okara,2023,Wheat,8352,461.1,72.6,34.9,12147.5,1.454
+,0.7010828412413088,10.422342677589924,None,Normal,
+No action needed
+Rahim Yar 
+Khan,2023,Wheat,11624,363.7,91.7,23.5,16032.7,1.379
+,0.3179425691356665,4.72655471278991,None,Normal,No
+action needed
+Okara,2023,Cotton,26283,458.2,128.2,20.6,23029.8,0.
+876,1.8422092845730227,26.42745034367051,None,Norma
+l,No action needed
+Okara,2018,Wheat,27189,440.2,170.0,34.3,47319.3,1.7
+4,2.1621244122041587,32.14228078336072,Unusually 
+high yield,Normal,verify data entry; study what 
+worked here
+Sargodha,2017,Cotton,8225,368.3,96.2,33.1,5619.3,0.
+683,-0.09947351656066979,-1.4269993325034647,None,N
+ormal,No action needed
+Rahim Yar 
+Khan,2021,Cotton,20085,445.0,64.2,34.3,14282.0,0.71
+1,0.18222139759344025,2.6140607241435188,None,Norma
+l,No action needed
+Multan,2024,Cotton,15731,310.7,96.5,27.2,12256.7,0.
+779,0.8663376176819959,12.428063718857674,None,Norm
+al,No action needed
+Multan,2021,Wheat,29007,399.2,127.4,29.2,45179.7,1.
+558,1.2323706852278002,18.320501988779327,None,Norm
+al,No action needed
+Faisalabad,2024,Cotton,11147,463.6,96.4,32.7,8933.2
+,0.801,1.0876693359459404,15.603182334794607,None,N
+ormal,No action needed
+Sahiwal,2022,Wheat,20757,240.8,53.0,25.0,22837.6,1.
+1,-1.107339243097323,-16.4617765162662,None,Normal,
+No action needed
+Multan,2024,Wheat,28024,298.6,86.3,23.1,36514.1,1.3
+03,-0.07030623993138488,-1.0451770915407943,None,No
+rmal,No action needed
+Okara,2022,Rice,27403,407.7,59.9,26.2,32026.2,1.169
+,-0.3373008957351333,-4.355741007782843,None,Normal
+,No action needed
+Rahim Yar 
+Khan,2018,Cotton,15253,296.8,56.0,22.2,8695.1,0.57,-1.2363137058254754,-17.735563132543163,None,Normal
+,No action needed
+Sargodha,2024,Cotton,8357,373.4,60.0,32.3,5558.0,0.
+665,-0.2805631042311698,-4.02482365463368,None,Norm
+al,No action needed
+Okara,2017,Cotton,26639,364.1,130.0,39.2,18909.7,0.
+71,0.17216086494507912,2.469737150691853,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Okara,2018,Rice,9918,430.6,90.4,31.7,12749.0,1.285,
+0.3976491658807493,5.135049448245543,None,Normal,No
+action needed
+Bahawalpur,2018,Wheat,29545,437.3,82.9,31.8,34705.4
+,1.175,-0.7241989709916808,-10.765988551466176,None
+,Normal,No action needed
+Multan,2017,Cotton,12928,382.3,87.0,29.8,8679.7,0.6
+71,-0.22019990834100314,-3.1588822139236084,None,No
+rmal,No action needed
+Rahim Yar 
+Khan,2017,Cotton,17902,293.0,61.1,29.7,11188.5,0.62
+5,-0.6829844101656143,-9.79776659270083,None,Normal
+,No action needed
+Sargodha,2022,Wheat,22135,321.9,90.0,34.9,28634.9,1
+.294,-0.11628307258406145,-1.728671647316793,None,N
+ormal,No action needed
+Sahiwal,2015,Cotton,22434,256.8,93.6,28.4,14565.8,0
+.649,-0.4415316266049476,-6.334000829860543,None,No
+rmal,No action needed
+Multan,2022,Cotton,13356,259.8,71.7,19.3,8035.6,0.6
+02,-0.9143766610779199,-13.11720878208945,None,Norm
+al,No action needed
+Bahawalpur,2024,Rice,12113,112.4,44.8,32.4,10325.2,
+0.852,-2.345742012392332,-30.291780443653536,"Droug
+ht risk, Low fertilizer, Low 
+yield",Critical,"arrange canal/tubewell irrigation;
+increase fertilizer to recommended dose; inspect 
+soil, seed quality and water management"
+Bahawalpur,2018,Cotton,6854,172.8,81.8,24.6,4609.0,
+0.672,-0.21013937569264202,-3.0145586404719316,Drou
+ght risk,Warning,arrange canal/tubewell irrigation
+Rahim Yar 
+Khan,2015,Cotton,12484,411.9,99.8,41.9,7260.0,0.582
+,-1.1155873140451422,-16.003680251123022,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Lahore,2019,Cotton,10440,317.1,77.2,28.5,7569.2,0.7
+25,0.32306885467049584,4.634590752467038,None,Norma
+l,No action needed
+Lahore,2018,Wheat,12533,557.4,80.7,35.6,18027.7,1.4
+38,0.6193462498587716,9.207241245099262,None,Normal
+,No action needed
+Lahore,2023,Rice,21273,333.3,65.1,36.7,25108.5,1.18
+,-0.2676073554094898,-3.4557522576422306,None,Norma
+l,No action needed
+Faisalabad,2024,Wheat,29925,328.1,102.9,33.5,42996.
+1,1.437,0.6142377128973636,9.131297405568596,None,N
+ormal,No action needed
+Okara,2022,Cotton,10822,574.7,72.6,40.3,6584.8,0.60
+8,-0.8540134651877532,-12.251267341379368,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Faisalabad,2019,Rice,6253,268.5,90.9,23.9,7356.3,1.
+176,-0.2929504609824513,-3.7830208940569987,None,No
+rmal,No action needed
+Sargodha,2016,Cotton,25683,626.7,89.9,32.0,20717.4,
+0.807,1.148032531836107,16.46912377550469,None,Norm
+al,No action needed
+Sargodha,2015,Wheat,27885,475.3,95.9,34.4,40922.1,1
+.468,0.7726023587010288,11.485556431019273,None,Nor
+mal,No action needed
+Bahawalpur,2015,Cotton,26089,280.3,87.0,29.2,16618.
+0,0.637,-0.562258018385281,-8.065883711280685,None,
+Normal,No action needed
+Sahiwal,2021,Rice,22092,473.2,87.2,27.9,26736.2,1.2
+1,-0.07753406361227844,-1.0012374845314365,None,Nor
+mal,No action needed
+Okara,2017,Rice,28281,609.6,91.0,38.8,35482.5,1.255
+,0.20757587408353792,2.680534675134738,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Faisalabad,2018,Rice,23372,466.1,84.7,35.9,30453.5,
+1.303,0.5116931409590761,6.607758312112022,None,Nor
+mal,No action needed
+Lahore,2020,Cotton,29044,314.4,90.2,43.0,16091.2,0.
+554,-1.397282228199252,-20.044740307770013,Heat 
+stress,Warning,shift sowing date or use 
+heat-tolerant variety
+Sahiwal,2019,Rice,20070,464.5,109.9,34.0,27340.9,1.
+362,0.8855039481602591,11.434970699229918,None,Norm
+al,No action needed
+Lahore,2015,Rice,25494,408.7,95.5,35.4,31323.8,1.22
+9,0.04284568785928946,0.5532885384387454,None,Norma
+l,No action needed
+Rahim Yar 
+Khan,2024,Rice,26847,227.0,59.7,31.7,28473.4,1.061,
+-1.0215647462050943,-13.191994190981704,None,Normal
+,No action needed
+Lahore,2019,Wheat,26002,437.2,98.8,25.8,33593.1,1.2
+92,-0.1265001465068786,-1.8805593263781284,None,Nor
+mal,No action needed
